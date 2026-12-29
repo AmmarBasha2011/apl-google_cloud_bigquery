@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة google_cloud_bigquery للغة APL
 
 بيج كويري. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google.cloud.bigquery`.
